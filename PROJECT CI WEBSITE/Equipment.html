@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HUS SYSTEM - Equipment</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* Tambahan styling tabel */
+    .equipment-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .equipment-table th, .equipment-table td {
+      padding: 12px 15px;
+      text-align: middle;
+      border-bottom: 1px solid #ddd;
+      font-size: 14px;
+    }
+
+    .equipment-table th {
+      background-color: #f4f4f4;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .equipment-table tr:hover {
+      background-color: #f9f9f9;
+    }
+
+    .equipment-table img {
+      width: 120px;
+      height: auto;
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .equipment-table th, .equipment-table td {
+        font-size: 12px;
+        padding: 8px;
+      }
+      .equipment-table img {
+        width: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-logo">HILLCON UNDERCARRIAGE SYSTEM</span>
+        <button id="toggleSidebar" class="hamburger" title="Toggle menu"><i class="fas fa-ellipsis-v"></i></button>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="user">
+        USER <i class="fas fa-caret-down"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <nav>
+      <ul>
+        <li><a href="home.html"><i class="fas fa-home"></i> <span>HOME</span></a></li>
+        <li><a href="dashboard.html"><i class="fas fa-th-large"></i> <span>DASHBOARD</span></a></li>
+        <li class="active"><a href="equipment.html"><i class="fas fa-truck-pickup"></i> <span>EQUIPMENT</span></a></li>
+        <li><i class="fas fa-wrench"></i> <span>SERVICE HISTORY</span></li>
+        <li><i class="fas fa-check"></i> <span>INSPECTIONS</span></li>
+        <li><i class="fas fa-tachometer-alt"></i> <span>SCOREBOARD</span></li>
+        <li><i class="fas fa-users"></i> <span>TEAM</span></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <section>
+      <h1>Equipment List</h1>
+      <table class="equipment-table">
+        <thead>
+          <tr>
+            <th>Logo</th>
+            <th>Type</th>
+            <th>Code</th>
+            <th>Model</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="images/D65E-12.png" alt="BULLDOZER Logo"></td>
+            <td>BULLDOZER</td>
+            <td>BDKM0190011</td>
+            <td>D65P-12</td>
+          </tr>
+          <tr>
+            <td><img src="images/D85ESS.png" alt="BULLDOZER Logo"></td>
+            <td>BULLDOZER</td>
+            <td>BDKMO200057</td>
+            <td>D85E-SS-2 / S5</td>
+          </tr>
+          <tr>
+            <td><img src="images/PC210-10M0.png" alt="EXCAVATOR Logo"></td>
+            <td>EXCAVATOR</td>
+            <td>EXKM0200044</td>
+            <td>PC210-10MO</td>
+          </tr>
+          <tr>
+            <td><img src="images/SY215C.png" alt="EXCAVATOR Logo"></td>
+            <td>EXCAVATOR</td>
+            <td>EXSN21071</td>
+            <td>SY215C</td>
+          </tr>
+          <tr>
+            <td><img src="images/EC480DL.webp" alt="EXCAVATOR Logo"></td>
+            <td>EXCAVATOR</td>
+            <td>EXVV0500012</td>
+            <td>EC480DL</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Floating Chat -->
+  <a class="floating-chat" href="#" title="Help / Chat">
+    <i class="fas fa-comment"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
